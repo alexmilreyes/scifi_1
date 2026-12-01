@@ -2,7 +2,7 @@ Here are detailed profiles for each character in Rhythms of the Concrete Jungle,
 
 Marcello Rodriguez
 Age: 17
-Background: Born and raised in Washington Heights, Marcello is a first-generation American with Dominican parents. He's torn between his cultural roots and the modern American life he's living. His father works at the Dominican Republic Consulate, which gives Marcello a personal connection to the island's politics and exile community.
+Background: Born and raised in Washington Heights, Marcello is a first-generation American with Dominican parents. He was 16 when his father died three months ago; his birthday fell in the three months since, so he is 17 now. He's torn between his cultural roots and the modern American life he's living. His father works at the Dominican Republic Consulate, which gives Marcello a personal connection to the island's politics and exile community.
 Role: The protagonist, Marcello's journey is central to the narrative. His discovery of the map sparks the adventure, and his motivation is deeply tied to saving his family's bodega while exploring his identity. His love for both rock and Dominican music symbolizes his cultural duality.
 Skills/Traits: Curious, resourceful, and empathetic. His understanding of the neighborhood's culture, history, and family stories is pivotal in solving the treasure’s clues.
 Contribution: Marcello embodies the theme of cultural fusion and the struggle of identity in a melting pot like NYC. His leadership brings the group together and shows how personal history can connect to larger political history — especially when the treasure is a draft of the 1963 Dominican constitution.

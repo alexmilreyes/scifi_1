@@ -57,13 +57,14 @@ The map leads them through Washington Heights' lesser-known areas, revealing:
 - This contact warns them: "People are still looking for what your father tried to hide"
 
 ### Chapter 5: El Jefe - The First Antagonist (Who Isn't)
-El Jefe, a 26-year-old undocumented gang leader, notices their movements and begins to follow them. His background:
-- Born in Washington Heights; avoids police and everyday visibility due to his status
-- Carries family guilt; his family was connected to a top Trujillo official during the dictatorship
-- Operates in shadows as a gang leader but is driven by love for his culture
-- Protects the neighborhood's secrets for his own reasons
+El Jefe, 26, known as The Watcher, notices their movements and begins to follow them. His background:
+- Has lived in Washington Heights most of his life; avoids police and everyday visibility because he is undocumented
+- Carries an exile-linked family history and the guilt that has kept him in the shadows
+- Both his parents and Marcello's father were tied to the same protected document; Marcello's father entered the country legally, El Jefe's parents entered illegally
 
-**First Confrontation**: A tense clash with El Jefe's crew. During their exchange, Marcello realizes El Jefe is not the true enemy—he is protecting his own secrets and is wary of the same shadowy group hunting the draft.
+He watches first and acts later, using presence, local knowledge, and quiet pressure rather than open confrontation.
+
+**First Pressure**: A tense evasion as El Jefe watches them from across the street. During it, Marcello realizes El Jefe is not the true enemy — he is protecting his own secrets and is wary of the same shadowy group hunting the draft.
 
 **Key Discovery**: They find a scrap of paper confirming someone else is searching for the constitutional artifact. El Jefe may know more about the exile networks than he initially reveals.
 
@@ -71,7 +72,7 @@ El Jefe, a 26-year-old undocumented gang leader, notices their movements and beg
 The map leads them into NYC's subway tunnels, where they find:
 - Historical graffiti and clues from past adventurers
 - A puzzle related to the subway's role in the exile network
-- Evidence that the draft was smuggled through New York's underground world, using some of the same older corridors once connected to Caribbean trade and island routes tied to early Hispaniola arrivals
+- Evidence that the draft was smuggled through New York's underground world in the 1960s, using subway maintenance corridors and service tunnels — 1900s infrastructure, used by the exile network because it was out of sight, not because it was old
 
 Using Ana's historical knowledge and Lola's tech, they decode the tunnel clues.
 
@@ -106,8 +107,9 @@ The map leads them to a rooftop where they must solve a riddle using NYC's skyli
 
 ### Chapter 10: The Hidden Heart
 The final location is the Morris-Jumel Mansion in Washington Heights:
-- A historic site with strong Hispaniola ties, from Juan Rodriguez's early Santo Domingo origins to Stephen Jumel's Caribbean refugee background
-- Once a cultural hub and safe space for Dominican exiles, a museum today that connects the mansion's colonial past to modern Dominican-American stories
+- Built in 1765; George Washington's headquarters in 1776. Stephen Jumel, a French merchant and planter and a refugee from Saint-Domingue — now Haiti — bought it in 1810
+- Juan Rodriguez, born in Santo Domingo and the first documented non-indigenous resident of Manhattan, arrived in 1613 — a separate, earlier Hispaniola connection, not a Jumel one
+- Not a documented Dominican exile hub. The exile network secretly used the mansion to hide the box in 1963–65 — a secret use, not a public hub — and it is a museum today that connects the mansion's colonial past to modern Dominican-American stories
 - Now filled with traps and guardians
 - Inside is a hidden box containing cultural artifacts and the first draft of the 1963 Dominican constitution
 
@@ -121,7 +123,7 @@ The final location is the Morris-Jumel Mansion in Washington Heights:
 ## ACT SIX: THE TRUE CONFRONTATION
 
 ### Chapter 11: The Alliance
-The real antagonists emerge—the shadowy group responsible for Marcello's father's death and the search for the constitutional artifact. Marcello and his crew must decide whether to trust El Jefe.
+The real antagonists emerge — the successors of the 1963 junta officers, now businessmen, political fixers, and a private security network in the Dominican Republic and New York. They are against the Bosch constitution, as the junta was: the draft is proof of what their families did in the coup and of the land and wealth they took under the junta, and if it becomes public it embarrasses them and threatens that wealth. They are responsible for Marcello's father's death and the search for the constitutional artifact. He was about to deposit a copy of the draft with an archive — the CUNY Dominican Studies Institute — which would have made it public and citable; they killed him to stop the deposit, and have been hunting the original ever since. Marcello and his crew must decide whether to trust El Jefe.
 
 **The Turning Point**: El Jefe reveals:
 - His exile connections and family history
@@ -142,6 +144,8 @@ Marcello organizes an exhibition at the community center featuring:
 - The story of Dominican exiles and their fight for democracy
 
 The old community space is revitalized as a cultural center celebrating Dominican and local heritage.
+
+It is safe to show the draft now for two reasons. First, the successors were exposed and defeated in Chapter 11, so the network that killed his father can no longer act quietly. Second, Marcello completes the deposit his father was killed trying to make: a copy of the draft is deposited with the CUNY Dominican Studies Institute, so the document is now public and citable — publicity is the protection. Destroying the original would no longer destroy the proof.
 
 ### Chapter 13: Epilogue - New Rhythms, Old Stories
 The group reflects on their journey:
@@ -185,7 +189,7 @@ Marcello is seen balancing college life with helping at the bodega, now expanded
 
 3. **El Jefe's True Nature**: The antagonist becomes an ally, revealing his own guilt, undocumented struggle, and connection to the exile community
 
-4. **The Shadowy Organization**: A mysterious group—not just local gangs—is responsible for the hunt and Marcello's father's death
+4. **The Shadowy Organization**: The successors of the 1963 junta officers — businessmen, political fixers, and a private security network — are responsible for the hunt and Marcello's father's death. They killed him to stop him depositing a copy of the draft with the CUNY Dominican Studies Institute, and they hunt the original to suppress proof of what their families did in the coup
 
 5. **The Map Was a Message**: The hidden annotations and clues were placed by Marcello's father as a breadcrumb trail of protection
 
@@ -205,9 +209,7 @@ Marcello is seen balancing college life with helping at the bodega, now expanded
 ## LOCATIONS (Key Treasure Hunt Sites)
 
 - The Hispanic Museum and Library
-- The Dominican Arts and Culture Center
 - CUNY Dominican Studies Institute
-- Alianza Dominicana Cultural Center
 - The Dyckman Farm House
 - The Morris-Jumel Mansion
 - Subway tunnels (Four-way tunnel sequence near the West Side Greenway)
