@@ -33,7 +33,7 @@ and the hidden road will answer.
 
 Ana read it twice under her breath. Carlos leaned in, mouthing the words like he was listening for the bar structure. I watched them work it the same way I’d watched Carlos break down a verse on the train—finding the pattern, the repeated images, the thing that had to line up.
 
-“Valley… light… moonlight… stars,” Ana said. She opened her composition book to the page where she’d copied the lyrics. Her finger stopped on the stanza.
+“Valley… light… moonlight… stars,” Ana said. She opened her composition book to the page where she’d copied the song’s images as a riddle. Her finger stopped on the lines.
 
 “There in the valley
 A light, bathed
