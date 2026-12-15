@@ -1,0 +1,44 @@
+# Story Bible — Sudowrite export
+
+Exported / read from Sudowrite on December 15, 2026, before the style rewrite of Chapters 1–4. Character cards, worldbuilding, and outline are in `characters/sudowrite_characters.md`, `worldbuilding.md`, and `outline_sudowrite.md`, with source CSVs in `sudowrite_exports/`.
+
+## Genre
+
+YA historical adventure and coming-of-age mystery set in late-1990s Washington Heights, New York. Dominican-American identity and duality, inherited legacy, democracy and resistance, redemption, undocumented experience. Grounded teen treasure hunt in the spirit of The Goonies, told in Marcello's first-person voice.
+
+## Style
+
+First-person past tense, Marcello only. Observational, understated, Huck Finn digressive. Concrete sensory detail (bakeries, motor oil, music, heat). Close to the body and street like “Chicken and Rooster.” Natural Spanglish. No head-hopping, no heavy metaphor.
+
+Dominican detail and language (inspired by Margarita Lila Rosa, "Chicken and Rooster"): Write Dominican life from inside, with specific sensory detail — food, smell, sound, heat, street, bodega, garage, church, music — before explanation. Spanish code-switching should sound like lived speech, in dialogue and in Marcello's thoughts, with Dominican rhythm and phrasing, not translated or decorated for outsiders. Metaphors should be grounded in Washington Heights and Dominican home life, not generic adventure language. Let the neighborhood watch: being seen, known, and judged is part of the danger and the love. Give Marianela tenderness, fear, and interior life, not just expectations. Keep Marcello's first-person voice clear and propulsive for a YA adventure — borrow Rosa's attention, not her third-person vignette structure.
+
+## Braindump
+
+Late spring 1998, Washington Heights / Inwood, New York. Dominican-American neighborhood. Story follows Marcello Rodriguez, 17, a Dominican-American teenager at George Washington High School (549 Audubon Ave). First-person past tense, observational voice inspired by Huckleberry Finn—digressive, understated, sensory, with quiet grief. Not magical realism. Grounded adventure in the spirit of The Goonies: a group of teenagers following a map through their own neighborhood.
+
+Marcello's father died three months earlier, under mysterious circumstances. While alone in his uncle's garage (motor oil, old vinyl, café cans, the ghost of plantains), Marcello finds a map hidden inside a record sleeve of the old song "Casita de Campo," along with a short note in his father's handwriting: "This must be protected." He catches himself still listening for the side door the way he used to when his father was alive.
+
+He brings in his crew:
+
+Lola: tech-minded, radio and gadget tinkerer, notices physical details others miss (seams in walls, things that don't sit right).
+Carlos: lives in Highbridge, Bronx; Marcello sees him as a brother. Street-smart, studies hip-hop lyrics the way other people study poetry. Not a fan of lectures.
+Ana: worked a summer job in the archival collections at Fort Washington Library through Alianza Dominicana's youth employment program. Naturally slips into explaining history out loud, like a museum guide. Carlos is not always a fan of this.
+
+They play the record. The lyrics about a little white house in the country ("casita de campo") lead them to the Dyckman Farmhouse at Broadway & 204th Street—the last Dutch Colonial farmhouse left on Manhattan, with a small garden, reproduction smokehouse, and reconstructed Hessian Hut on the grounds.
+At the farmhouse they explore the interior and grounds. Ana talks history. Lola finds a hidden panel in a wall and they discover a short riddle. Ana and Carlos work the riddle; the solution is a specific stanza from "Casita de Campo" ("There in the valley / A light, bathed / By full moonlight…"). The riddle tells them a new mark on the map will only appear under a certain kind of light. They return to the garage. Lola uses a crude UV setup. New marks appear, pointing further into the neighborhood (warehouse blocks north/east of Dyckman).
+As they leave the farmhouse they are noticed for the first time by a man they later understand as El Jefe—still, watching, not yet confronting.
+The larger story involves older exile-style routes through northern Manhattan, cultural memory, and something Marcello's father was protecting that is still being hunted. The early draft of the 1963 Bosch constitution — approved April 29, 1963, overthrown in the September 1963 coup, and hidden in 1963–65 — is part of the deeper mystery but should not be named or fully understood early; the characters discover what the map is really pointing toward later. The people still hunting it are the post-coup military junta, not Trujillo agents. Juan Rodríguez (first documented non-Indigenous resident of the area that became New York, from Santo Domingo in 1613) is a quiet historical undercurrent that Ana can begin to surface as the story deepens—the sense that people from the island have been arriving and making lives here for a very long time.
+Tone: sensory neighborhood detail (Dominican bakeries and cake, double-parked cars with loud music, vendors selling fruit and cologne, the 34th Precinct, Fort Tryon Park, Anne Loftus Playground). Music as emotional weather (merengue, bachata, hip-hop of the era). Understated grief. Friendship and capability. The map is both adventure and inheritance.
+Keep everything in Marcello's first-person perspective. No head-hopping. The prose should feel close to the body and the street—immediate, specific, lived-in.
+
+## Synopsis
+
+In late-1990s Washington Heights, teenager Marcello finds a map hidden inside his late father’s copy of the record “Casita de Campo,” along with a short note in his father’s handwriting: “This must be protected.” Still carrying the quiet weight of that absence, he brings in his closest friends—Lola, who builds and fixes things; Carlos, his Highbridge brother-figure who hears the world through hip-hop lyrics; and Ana, who spent a summer in the archival collections at Fort Washington Library through Alianza Dominicana and cannot help turning places into history.
+
+The song’s lyrics about a little white house in the country lead them to the Dyckman Farmhouse, the last Dutch Colonial farmhouse left on Manhattan. Exploring the museum and its grounds (the garden, smokehouse, and reconstructed Hessian Hut), they find a hidden panel and a riddle whose answer is a stanza from the same song. The riddle tells them the next marks on the map will only appear under a certain kind of light. Back in the garage, Lola’s UV setup reveals a new path pointing deeper into the neighborhood. As they leave the farmhouse they are noticed for the first time by a quiet watcher they come to know as El Jefe.
+
+What begins as a neighborhood adventure becomes a search for what Marcello’s father was protecting. Following the map’s successive marks, the crew moves through lesser-known corners of Washington Heights and Inwood, old exile-style routes, and places that still carry quiet cultural weight. Along the way they encounter warnings that feel personal, learn that the post-coup military junta’s people are still looking for the same thing, and begin to understand that El Jefe’s motives are more complicated than simple opposition. Lola’s technical skill, Carlos’s street knowledge, and Ana’s historical eye each become necessary at different points—especially when the map leads them into older infrastructure and restricted spaces beneath the city.
+
+The deeper they go, the more clearly Marcello’s father’s death is tied to the object the map was made to guard. Only later do they fully understand what that object is: an early draft of the 1963 Bosch constitution — approved April 29, 1963, overthrown in the September 1963 coup, and hidden in 1963–65 — moved and hidden through exile networks that once ran through northern Manhattan. Reaching the final mapped location — the Morris-Jumel Mansion — they recover both the document and a letter that explains why it had to be protected. The discovery forces a choice—about trust, about El Jefe, and about what it means to keep a story alive in the neighborhood that shaped them.
+
+In the end the map’s work is finished, but the living work continues: the artifacts and the truth become part of a renewed community space — an exhibition at the Morris-Jumel Mansion, including a public memorial for Marcello’s father — and the Heights remains both the same and changed. The story stays grounded in the sensory life of late-1990s Washington Heights—bakeries, double-parked cars, music from open windows, the 34th Precinct, Fort Tryon, Dyckman Street—and in the longer presence of people from the island in this city, reaching back as far as Juan Rodríguez. It is a story about inheritance, democracy and resistance, and the quiet work of keeping a neighborhood’s stories alive.
